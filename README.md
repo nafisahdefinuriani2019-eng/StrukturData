@@ -1,4 +1,4 @@
-# Sistem Perpustakaan Sederhana
+# Sistem Perpustakaan 
 
 ## Deskripsi
 Program ini dibuat untuk mengimplementasikan dua struktur data pada Python, yaitu Dictionary dan List. 
